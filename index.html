@@ -69,7 +69,6 @@
     </script>
 
     <style>
-        /* Base & Custom Scrollbar */
         body {
             background-color: #060913;
             color: #f8fafc;
@@ -91,7 +90,6 @@
             background: rgba(251, 191, 36, 0.65);
         }
 
-        /* Glassmorphism Core Classes */
         .glass-panel {
             background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
             backdrop-filter: blur(20px);
@@ -108,13 +106,11 @@
             box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), inset 0 1px 0 0 rgba(251, 191, 36, 0.25);
         }
 
-        /* 3D Tilt Wrapper */
         .tilt-card {
             transform-style: preserve-3d;
             transition: transform 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.3s ease;
         }
 
-        /* Preloader Cake & Candle Animations */
         #preloader {
             transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.8s ease, transform 0.8s ease;
         }
@@ -141,7 +137,6 @@
             50% { transform: translateY(-14px) scale(1.2); opacity: 1; }
         }
 
-        /* Interactive Wish Candle Smoke */
         .smoke-puff {
             opacity: 0;
             pointer-events: none;
@@ -155,7 +150,6 @@
             100% { opacity: 0; transform: translateY(-55px) translateX(-6px) scale(1.9); }
         }
 
-        /* Scroll Reveal Utility */
         .reveal-on-scroll {
             opacity: 0;
             transform: translateY(32px);
@@ -166,14 +160,12 @@
             transform: translateY(0);
         }
 
-        /* Gold Gradient Text */
         .text-gold-gradient {
             background: linear-gradient(135deg, #fef08a 0%, #fbbf24 45%, #d97706 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
 
-        /* Shimmer Button */
         .btn-gold-shimmer {
             background: linear-gradient(110deg, #f59e0b 0%, #fbbf24 40%, #fef3c7 50%, #fbbf24 60%, #d97706 100%);
             background-size: 200% 100%;
@@ -187,46 +179,33 @@
          1. PRELOADER: PUDÍN DE CUMPLEAÑOS ANIMADO
     ========================================================== -->
     <div id="preloader" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#050811] px-6 text-center">
-        <!-- Ambient glow behind cake -->
         <div class="absolute w-72 h-72 rounded-full bg-amber-500/20 blur-3xl animate-pulse"></div>
         <div class="absolute w-56 h-56 rounded-full bg-indigo-500/20 blur-3xl -translate-x-12 translate-y-8"></div>
 
-        <!-- Custom Detailed 3D-Style Birthday Pudding / Cake SVG -->
         <div class="relative z-10 cake-bounce mb-6">
             <svg width="210" height="210" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" class="drop-shadow-[0_20px_35px_rgba(245,158,11,0.3)]">
-                <!-- Floating Sparkles -->
                 <circle cx="42" cy="65" r="3.5" fill="#FDE68A" class="sparkle-particle" style="animation-delay: 0.1s"/>
                 <circle cx="178" cy="58" r="4" fill="#FBBF24" class="sparkle-particle" style="animation-delay: 0.5s"/>
                 <circle cx="62" cy="35" r="2.5" fill="#60A5FA" class="sparkle-particle" style="animation-delay: 0.8s"/>
                 <circle cx="160" cy="32" r="3" fill="#F472B6" class="sparkle-particle" style="animation-delay: 0.3s"/>
 
-                <!-- Cake Stand / Plato Elegante -->
                 <ellipse cx="110" cy="186" rx="78" ry="12" fill="url(#plateGrad)"/>
                 <ellipse cx="110" cy="183" rx="74" ry="9" fill="#1E293B" stroke="#FBBF24" stroke-width="1.5"/>
                 <path d="M96 186L90 202H130L124 186H96Z" fill="url(#goldMetal)"/>
                 <ellipse cx="110" cy="203" rx="34" ry="5" fill="#F59E0B"/>
 
-                <!-- Base Layer (Pudín / Bizcocho Chocolate & Vainilla) -->
                 <path d="M48 134C48 128 172 128 172 134V174C172 181 48 181 48 174V134Z" fill="url(#cakeBase)"/>
-                <!-- Cream Filling Stripe -->
                 <path d="M48 153C70 158 90 150 110 154C130 158 150 150 172 153V159C150 156 130 164 110 160C90 156 70 164 48 159V153Z" fill="#FEF3C7"/>
 
-                <!-- Top Tier (Pudín Superior) -->
                 <path d="M64 96C64 91 156 91 156 96V132C156 138 64 138 64 132V96Z" fill="url(#cakeTop)"/>
-
-                <!-- Glossy Caramel / White Chocolate Drip Glaze -->
                 <path d="M62 96C62 88 158 88 158 96C158 103 153 114 148 114C143 114 143 103 137 103C131 103 131 119 125 119C119 119 119 104 112 104C105 104 105 122 99 122C93 122 93 103 86 103C79 103 79 115 74 115C69 115 62 103 62 96Z" fill="url(#glazeGrad)"/>
-                
-                <!-- Top Surface Highlight -->
                 <ellipse cx="110" cy="94" rx="46" ry="9" fill="#FFFBEB"/>
 
-                <!-- Decorative Golden Berries / Pearls -->
                 <circle cx="80" cy="93" r="4" fill="#F59E0B"/>
                 <circle cx="140" cy="93" r="4" fill="#F59E0B"/>
                 <circle cx="95" cy="96" r="3.5" fill="#EC4899"/>
                 <circle cx="125" cy="96" r="3.5" fill="#3B82F6"/>
 
-                <!-- Candle Left -->
                 <rect x="85" y="64" width="7" height="27" rx="3.5" fill="url(#candleStripe1)"/>
                 <path d="M88.5 64V59" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round"/>
                 <g class="animate-flicker" style="transform-origin: 88.5px 54px;">
@@ -234,7 +213,6 @@
                     <path d="M88.5 47C88.5 47 91.5 51 91.5 54C91.5 55.8 90.2 57 88.5 57C86.8 57 85.5 55.8 85.5 54C85.5 51 88.5 47 88.5 47Z" fill="#FEF08A"/>
                 </g>
 
-                <!-- Candle Center (Taller) -->
                 <rect x="106" y="56" width="8" height="35" rx="4" fill="url(#candleStripe2)"/>
                 <path d="M110 56V50" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round"/>
                 <g class="animate-flicker" style="transform-origin: 110px 44px; animation-delay: 0.2s;">
@@ -242,7 +220,6 @@
                     <path d="M110 36C110 36 113.5 41 113.5 44.2C113.5 46.2 112 48 110 48C108 48 106.5 46.2 106.5 44.2C106.5 41 110 36 110 36Z" fill="#FEF9C3"/>
                 </g>
 
-                <!-- Candle Right -->
                 <rect x="128" y="64" width="7" height="27" rx="3.5" fill="url(#candleStripe1)"/>
                 <path d="M131.5 64V59" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round"/>
                 <g class="animate-flicker" style="transform-origin: 131.5px 54px; animation-delay: 0.35s;">
@@ -288,7 +265,6 @@
             </svg>
         </div>
 
-        <!-- Loader Status Text & Progress Bar -->
         <div class="relative z-10 w-full max-w-xs">
             <p id="loader-status" class="text-amber-300 font-semibold tracking-wider uppercase text-xs mb-3">
                 Encendiendo las velas...
@@ -304,13 +280,8 @@
          2. AMBIENT ANIMATED GLASSMORPHISM BACKGROUND ORBS
     ========================================================== -->
     <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
-        <!-- Deep gradient base -->
         <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,#131f3f_0%,#060913_65%,#03050a_100%)]"></div>
-        
-        <!-- Subtle Grid Pattern -->
         <div class="absolute inset-0 opacity-[0.04]" style="background-image: linear-gradient(to right, #ffffff 1px, transparent 1px), linear-gradient(to bottom, #ffffff 1px, transparent 1px); background-size: 48px 48px;"></div>
-
-        <!-- Floating Light Orbs -->
         <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-amber-500/20 blur-[110px] animate-float-slow"></div>
         <div class="absolute top-1/3 -right-24 w-[28rem] h-[28rem] rounded-full bg-indigo-600/20 blur-[120px] animate-float-delayed"></div>
         <div class="absolute -bottom-32 left-1/4 w-[26rem] h-[26rem] rounded-full bg-amber-400/15 blur-[110px] animate-pulse-glow"></div>
@@ -340,7 +311,6 @@
 
         <!-- HERO SECTION -->
         <header class="glass-panel rounded-3xl p-7 sm:p-12 md:p-14 text-center relative overflow-hidden tilt-card">
-            <!-- Decorative corner accents -->
             <div class="absolute top-0 left-1/2 -translate-x-1/2 w-2/3 h-px bg-gradient-to-r from-transparent via-amber-400/70 to-transparent"></div>
             <div class="absolute -top-20 right-10 w-44 h-44 bg-amber-400/10 rounded-full blur-2xl pointer-events-none"></div>
 
@@ -359,7 +329,6 @@
                 Hoy celebramos la vida del mejor guía, consejero, aliado de proyectos y apoyo incondicional que se puede tener.
             </p>
 
-            <!-- Hero Action Buttons -->
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <button onclick="triggerCelebration()" class="w-full sm:w-auto btn-gold-shimmer text-slate-950 font-extrabold text-sm sm:text-base px-7 py-3.5 rounded-2xl shadow-[0_10px_30px_rgba(245,158,11,0.35)] hover:shadow-[0_15px_35px_rgba(245,158,11,0.55)] transition-all transform hover:-translate-y-0.5 active:scale-95 flex items-center justify-center gap-2.5 cursor-pointer">
                     <i data-lucide="party-popper" class="w-5 h-5"></i>
@@ -373,7 +342,7 @@
         </header>
 
         <!-- =========================================================
-             4. GALERÍA EDITORIAL DE RECUERDOS (3 FOTOS)
+             4. GALERÍA EDITORIAL DE RECUERDOS (3 FOTOS DE GITHUB)
         ========================================================== -->
         <section class="reveal-on-scroll space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 px-1">
@@ -388,7 +357,7 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- FOTO #01: Carrusel -->
+                <!-- FOTO #01: Carrusel (WhatsApp Image 2026-12-04 at 1.14.51 PM.jpeg) -->
                 <article class="glass-panel rounded-3xl p-4 flex flex-col justify-between group tilt-card hover:border-amber-400/40 transition-all">
                     <div>
                         <div class="flex items-center justify-between mb-3 px-1">
@@ -398,7 +367,7 @@
                             <span class="text-xs text-slate-400 font-medium">Carrusel</span>
                         </div>
                         <div class="relative overflow-hidden rounded-2xl aspect-[4/4.3] bg-slate-900 border border-white/10 cursor-pointer" onclick="openPhotoModal(0)">
-                            <img id="photo-img-0" src="image_8b5a31.jpg" onerror="handleImgFallback(this, 0)" alt="Infancia en el carrusel con papá" class="w-full h-full object-cover object-[center_22%] transition-transform duration-700 group-hover:scale-105">
+                            <img id="photo-img-0" src="WhatsApp%20Image%202026-12-04%20at%201.14.51%20PM.jpeg" onerror="handleImgFallback(this, 0)" alt="Infancia en el carrusel con papá" class="w-full h-full object-cover object-[center_24%] transition-transform duration-700 group-hover:scale-105">
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
                             <button onclick="event.stopPropagation(); triggerUpload(0)" title="Cambiar foto" class="absolute top-3 right-3 p-2 rounded-full bg-slate-950/70 hover:bg-amber-400 text-white hover:text-slate-950 backdrop-blur-md border border-white/15 transition opacity-90 sm:opacity-0 sm:group-hover:opacity-100 cursor-pointer">
                                 <i data-lucide="camera" class="w-4 h-4"></i>
@@ -414,7 +383,7 @@
                     </div>
                 </article>
 
-                <!-- FOTO #02: Creciendo juntos -->
+                <!-- FOTO #02: Creciendo juntos (1WhatsApp Image 2026-12-04 at 1.14.51 PM.jpeg) -->
                 <article class="glass-panel rounded-3xl p-4 flex flex-col justify-between group tilt-card hover:border-amber-400/40 transition-all">
                     <div>
                         <div class="flex items-center justify-between mb-3 px-1">
@@ -424,7 +393,7 @@
                             <span class="text-xs text-slate-400 font-medium">Ejemplo</span>
                         </div>
                         <div class="relative overflow-hidden rounded-2xl aspect-[4/4.3] bg-slate-900 border border-white/10 cursor-pointer" onclick="openPhotoModal(1)">
-                            <img id="photo-img-1" src="image_0b51dd.jpg" onerror="handleImgFallback(this, 1)" alt="Creciendo juntos abrazo" class="w-full h-full object-cover object-[center_20%] transition-transform duration-700 group-hover:scale-105">
+                            <img id="photo-img-1" src="1WhatsApp%20Image%202026-12-04%20at%201.14.51%20PM.jpeg" onerror="handleImgFallback(this, 1)" alt="Creciendo juntos abrazo" class="w-full h-full object-cover object-[center_18%] transition-transform duration-700 group-hover:scale-105">
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
                             <button onclick="event.stopPropagation(); triggerUpload(1)" title="Cambiar foto" class="absolute top-3 right-3 p-2 rounded-full bg-slate-950/70 hover:bg-amber-400 text-white hover:text-slate-950 backdrop-blur-md border border-white/15 transition opacity-90 sm:opacity-0 sm:group-hover:opacity-100 cursor-pointer">
                                 <i data-lucide="camera" class="w-4 h-4"></i>
@@ -440,7 +409,7 @@
                     </div>
                 </article>
 
-                <!-- FOTO #03: Hoy y siempre (Recortada limpiamente en las personas) -->
+                <!-- FOTO #03: Hoy y siempre (as.jpeg) -->
                 <article class="glass-card-gold rounded-3xl p-4 flex flex-col justify-between group tilt-card relative">
                     <div>
                         <div class="flex items-center justify-between mb-3 px-1">
@@ -449,9 +418,8 @@
                             </span>
                             <span class="text-xs text-amber-300 font-semibold">El Mejor Equipo</span>
                         </div>
-                        <!-- Recorte con scale & object-position para ocultar UI de captura de pantalla y enfocar a padre e hijo -->
                         <div class="relative overflow-hidden rounded-2xl aspect-[4/4.3] bg-slate-900 border border-amber-400/30 cursor-pointer" onclick="openPhotoModal(2)">
-                            <img id="photo-img-2" src="image_6c64b5.jpg" onerror="handleImgFallback(this, 2)" alt="Hoy y siempre celebrando juntos" class="w-full h-full object-cover object-[48%_43%] scale-[1.28] transition-transform duration-700 group-hover:scale-[1.34]">
+                            <img id="photo-img-2" src="as.jpeg" onerror="handleImgFallback(this, 2)" alt="Hoy y siempre celebrando juntos" class="w-full h-full object-cover object-[center_35%] transition-transform duration-700 group-hover:scale-105">
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent opacity-50 group-hover:opacity-30 transition-opacity"></div>
                             <button onclick="event.stopPropagation(); triggerUpload(2)" title="Cambiar foto" class="absolute top-3 right-3 p-2 rounded-full bg-slate-950/70 hover:bg-amber-400 text-white hover:text-slate-950 backdrop-blur-md border border-white/15 transition opacity-90 sm:opacity-0 sm:group-hover:opacity-100 cursor-pointer">
                                 <i data-lucide="camera" class="w-4 h-4"></i>
@@ -476,12 +444,10 @@
         ========================================================== -->
         <section id="carta-oficial" class="reveal-on-scroll">
             <div class="glass-panel rounded-3xl p-7 sm:p-12 md:p-14 relative overflow-hidden">
-                <!-- Decorative Quote Watermark -->
                 <div class="absolute top-6 right-8 font-serif text-8xl sm:text-9xl text-amber-400/10 select-none pointer-events-none leading-none">
                     ”
                 </div>
 
-                <!-- Header of Letter -->
                 <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-white/10">
                     <div class="flex items-center gap-3">
                         <div class="w-11 h-11 rounded-2xl bg-amber-400/15 border border-amber-400/30 flex items-center justify-center text-amber-400">
@@ -497,7 +463,6 @@
                     </span>
                 </div>
 
-                <!-- Exact Copy with Editorial Highlights -->
                 <div class="space-y-6 text-slate-200 text-base sm:text-lg md:text-[1.18rem] leading-[1.85] font-normal">
                     <p class="font-serif text-xl sm:text-2xl text-white font-semibold leading-relaxed">
                         Qué nota celebrar un año más contigo y seguir teniendo a mi <span class="text-amber-300 underline decoration-amber-400/50 decoration-2 underline-offset-4">partner de respaldo</span> para todo.
@@ -516,7 +481,6 @@
                     </p>
                 </div>
 
-                <!-- Signature & Commemorative Seal -->
                 <div class="mt-10 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
                     <div>
                         <p class="text-xs uppercase tracking-widest text-slate-400 mb-1">Firmado con orgullo</p>
@@ -525,7 +489,6 @@
                         </p>
                     </div>
 
-                    <!-- Seal Badge -->
                     <div class="glass-card-gold rounded-2xl px-5 py-3.5 flex items-center gap-3.5 self-stretch sm:self-auto">
                         <div class="w-10 h-10 rounded-xl bg-amber-400 text-slate-950 flex items-center justify-center shrink-0 shadow-lg">
                             <i data-lucide="badge-check" class="w-6 h-6"></i>
@@ -540,7 +503,7 @@
         </section>
 
         <!-- =========================================================
-             6. RAZONES POR LAS QUE ERES EL MEJOR PARTNER (MICRO-INTERACCIONES)
+             6. RAZONES POR LAS QUE ERES EL MEJOR PARTNER
         ========================================================== -->
         <section class="reveal-on-scroll space-y-6">
             <div class="text-center max-w-xl mx-auto">
@@ -596,14 +559,11 @@
                     Haz clic sobre la llama para soplar la vela de cumpleaños y activar la sorpresa.
                 </p>
 
-                <!-- Interactive Candle Widget -->
                 <div class="flex flex-col items-center justify-center">
                     <button id="interactive-candle-btn" onclick="blowOutCandle()" aria-label="Soplar vela de cumpleaños" class="relative group cursor-pointer focus:outline-none p-4 rounded-3xl hover:bg-white/5 transition">
-                        <!-- Smoke Puffs (Hidden until blown out) -->
                         <div id="smoke-1" class="smoke-puff absolute top-2 left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-slate-300/60 blur-sm"></div>
                         <div id="smoke-2" class="smoke-puff absolute top-0 left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-slate-200/50 blur-md" style="animation-delay: 0.25s;"></div>
 
-                        <!-- Flame -->
                         <div id="candle-flame" class="relative mx-auto w-8 h-12 mb-1 transition-all duration-300 group-hover:scale-110">
                             <div class="absolute inset-0 bg-amber-400/40 rounded-full blur-xl animate-pulse"></div>
                             <svg viewBox="0 0 32 48" class="w-full h-full animate-flicker">
@@ -612,21 +572,17 @@
                             </svg>
                         </div>
 
-                        <!-- Wick -->
                         <div class="w-1 h-3 bg-slate-400 mx-auto rounded-full"></div>
 
-                        <!-- Candle Body -->
                         <div class="w-10 h-24 mx-auto rounded-xl bg-gradient-to-b from-amber-200 via-amber-400 to-amber-600 shadow-[0_10px_25px_rgba(245,158,11,0.4)] border border-amber-100/50 relative overflow-hidden">
                             <div class="w-full h-3 bg-white/30 -skew-y-12 mt-3"></div>
                             <div class="w-full h-3 bg-white/30 -skew-y-12 mt-4"></div>
                             <div class="w-full h-3 bg-white/30 -skew-y-12 mt-4"></div>
                         </div>
 
-                        <!-- Base -->
                         <div class="w-20 h-3 bg-slate-800 border border-amber-400/40 rounded-full mx-auto mt-1"></div>
                     </button>
 
-                    <!-- Secret Wish Revealed Box -->
                     <div id="wish-revealed" class="hidden mt-6 max-w-lg mx-auto glass-panel rounded-2xl p-5 border border-amber-400/40 animate-fade-in">
                         <p class="font-serif text-xl sm:text-2xl font-bold text-amber-300 mb-1">
                             ✨ ¡Deseo enviado al universo, Pa! ✨
@@ -682,38 +638,44 @@
          9. JAVASCRIPT: PRELOADER, CONFETI, TILT 3D, MODAL & VELA
     ========================================================== -->
     <script>
-        // Initialize Lucide Icons
         lucide.createIcons();
 
-        // Photo Data Store
+        // Photo Data Store apuntando directamente a tus archivos en GitHub Pages
         const photoStore = [
             {
                 tag: '#01 · INICIOS',
                 title: 'Infancia en el carrusel',
                 caption: 'Desde pequeño siempre ahí, cuidando cada vuelta y compartiendo sonrisas.',
-                src: 'image_8b5a31.jpg',
-                isScreenshot: false
+                src: 'WhatsApp%20Image%202026-12-04%20at%201.14.51%20PM.jpeg',
+                fallbackUrl: 'https://raw.githubusercontent.com/xrokirambox/cumple-papa/main/WhatsApp%20Image%202026-12-04%20at%201.14.51%20PM.jpeg'
             },
             {
                 tag: '#02 · LEGADO',
                 title: 'Creciendo juntos',
                 caption: 'Mi referente y mi ejemplo a seguir en cada etapa de la vida.',
-                src: 'image_0b51dd.jpg',
-                isScreenshot: false
+                src: '1WhatsApp%20Image%202026-12-04%20at%201.14.51%20PM.jpeg',
+                fallbackUrl: 'https://raw.githubusercontent.com/xrokirambox/cumple-papa/main/1WhatsApp%20Image%202026-12-04%20at%201.14.51%20PM.jpeg'
             },
             {
                 tag: '#03 · HOY Y SIEMPRE',
                 title: 'El mejor equipo',
                 caption: 'Celebrando la vida juntos, hoy y siempre como partners.',
-                src: 'image_6c64b5.jpg',
-                isScreenshot: true
+                src: 'as.jpeg',
+                fallbackUrl: 'https://raw.githubusercontent.com/xrokirambox/cumple-papa/main/as.jpeg'
             }
         ];
 
         let currentEditIndex = 0;
 
-        // Fallback generator in case local filenames are opened standalone without attachments
+        // Respaldo automático hacia raw.githubusercontent.com si abres el HTML en local
         function handleImgFallback(imgElement, index) {
+            if (!imgElement.dataset.triedGithubRaw) {
+                imgElement.dataset.triedGithubRaw = 'true';
+                imgElement.src = photoStore[index].fallbackUrl;
+                photoStore[index].src = photoStore[index].fallbackUrl;
+                return;
+            }
+
             const titles = ['Recuerdo #01: Carrusel', 'Recuerdo #02: Creciendo Juntos', 'Recuerdo #03: Hoy y Siempre'];
             const svgPlaceholder = `
                 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="650" viewBox="0 0 600 650">
@@ -732,9 +694,7 @@
             `;
             const encoded = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svgPlaceholder);
             imgElement.src = encoded;
-            imgElement.classList.remove('scale-[1.28]');
             photoStore[index].src = encoded;
-            photoStore[index].isScreenshot = false;
         }
 
         // Preloader Sequence
@@ -871,11 +831,9 @@
             reader.onload = function(event) {
                 const newSrc = event.target.result;
                 photoStore[currentEditIndex].src = newSrc;
-                photoStore[currentEditIndex].isScreenshot = false;
 
                 const cardImg = document.getElementById(`photo-img-${currentEditIndex}`);
                 cardImg.src = newSrc;
-                cardImg.classList.remove('scale-[1.28]', 'object-[48%_43%]');
                 cardImg.classList.add('object-center');
 
                 const modal = document.getElementById('photo-modal');
